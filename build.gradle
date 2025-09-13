@@ -1,0 +1,30 @@
+plugins {
+    id 'java'
+}
+
+group = 'snw.mods.tools'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+
+    maven {
+        url = "https://maven.fabricmc.net"
+    }
+}
+
+def lombok = 'org.projectlombok:lombok:1.18.38'
+dependencies {
+    implementation 'net.sf.jopt-simple:jopt-simple:5.0.4'
+    implementation 'net.fabricmc:mapping-io:0.7.1'
+
+    compileOnly lombok
+    annotationProcessor lombok
+
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+}
+
+test {
+    useJUnitPlatform()
+}

@@ -11,12 +11,16 @@ repositories {
     maven {
         url = "https://maven.fabricmc.net"
     }
+    maven {
+        url = "https://maven.neoforged.net"
+    }
 }
 
 def lombok = 'org.projectlombok:lombok:1.18.38'
 dependencies {
     implementation 'net.sf.jopt-simple:jopt-simple:5.0.4'
     implementation 'net.fabricmc:mapping-io:0.7.1'
+    implementation 'net.neoforged:srgutils:1.0.10'
 
     compileOnly lombok
     annotationProcessor lombok
